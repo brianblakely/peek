@@ -19,9 +19,9 @@ omarchy plugin add https://github.com/brianblakely/peek.git --enable --yes
 ## Shortcuts
 
 ```lua
-o.bind("SUPER + GRAVE", "Toggle floating window peek", "omarchy-shell b.peek toggle")
+o.bind("SUPER + CTRL + GRAVE", "Toggle floating window peek", "omarchy-shell b.peek toggle")
 o.bind("SUPER + ALT + GRAVE", "Enable floating window peek", "omarchy-shell b.peek enable")
-o.bind("SUPER + CTRL + GRAVE", "Disable floating window peek", "omarchy-shell b.peek disable")
+o.bind("SUPER + SHIFT + GRAVE", "Disable floating window peek", "omarchy-shell b.peek disable")
 ```
 
 ## Update
